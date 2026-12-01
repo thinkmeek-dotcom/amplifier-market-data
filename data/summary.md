@@ -1,6 +1,6 @@
 # Amplifier market snapshot
 
-**October 2026** · Source: [Realtor.com® Economic Research](https://www.realtor.com/research/data/) · fetched via download · generated 2026-11-23T23:22:47+00:00
+**October 2026** · Source: [Realtor.com® Economic Research](https://www.realtor.com/research/data/) · fetched via download · generated 2026-12-01T01:00:25+00:00
 
 | County | Median list price | Days on market | Active listings | % with a price cut | Pending ratio | Data month |
 |---|---|---|---|---|---|---|
