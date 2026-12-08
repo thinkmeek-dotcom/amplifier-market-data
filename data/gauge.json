@@ -1,48 +1,111 @@
 {
   "attribution": "Realtor.com® Economic Research",
   "attribution_link": "https://www.realtor.com/research/data/",
-  "generated_at": "2026-12-01T01:00:55+00:00",
+  "generated_at": "2026-12-08T01:15:36+00:00",
   "method": "Estimated from Realtor.com pending listings, days on market and price cuts.",
   "counties": {
-    "Jackson": {
-      "score": 33,
+    "Gwinnett": {
+      "score": 21,
       "zone": "slight_buyer",
       "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.2,
-      "pending_ratio": 0.2291,
-      "days_on_market": 72.0,
-      "price_cut_share": 0.21,
+      "month_raw": "202611",
+      "est_months_supply": 5.6,
+      "pending_ratio": 0.2141,
+      "days_on_market": 65.0,
+      "price_cut_share": 0.2387,
       "parts": {
-        "supply": 50,
-        "days_on_market": 11,
-        "price_cuts": 22
+        "supply": 42,
+        "days_on_market": 0,
+        "price_cuts": 0
       },
       "supply_math": {
-        "active_listings": 803,
-        "pending_listings": 184,
-        "est_monthly_contracts": 153,
+        "active_listings": 3726,
+        "pending_listings": 798,
+        "est_monthly_contracts": 665,
         "assumed_pending_months": 1.2
       }
     },
-    "Gwinnett": {
-      "score": 29,
-      "zone": "slight_buyer",
-      "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.4,
-      "pending_ratio": 0.2229,
-      "days_on_market": 59.0,
-      "price_cut_share": 0.2778,
+    "Barrow": {
+      "score": 42,
+      "zone": "balanced",
+      "zone_label": "Balanced Market",
+      "month_raw": "202611",
+      "est_months_supply": 4.4,
+      "pending_ratio": 0.2702,
+      "days_on_market": 67.0,
+      "price_cut_share": 0.1787,
       "parts": {
-        "supply": 47,
-        "days_on_market": 11,
+        "supply": 68,
+        "days_on_market": 22,
         "price_cuts": 11
       },
       "supply_math": {
-        "active_listings": 3809,
-        "pending_listings": 849,
-        "est_monthly_contracts": 708,
+        "active_listings": 631,
+        "pending_listings": 171,
+        "est_monthly_contracts": 142,
+        "assumed_pending_months": 1.2
+      }
+    },
+    "Walton": {
+      "score": 41,
+      "zone": "balanced",
+      "zone_label": "Balanced Market",
+      "month_raw": "202611",
+      "est_months_supply": 5.4,
+      "pending_ratio": 0.2216,
+      "days_on_market": 64.0,
+      "price_cut_share": 0.2591,
+      "parts": {
+        "supply": 46,
+        "days_on_market": 60,
+        "price_cuts": 10
+      },
+      "supply_math": {
+        "active_listings": 634,
+        "pending_listings": 141,
+        "est_monthly_contracts": 118,
+        "assumed_pending_months": 1.2
+      }
+    },
+    "Jackson": {
+      "score": 23,
+      "zone": "slight_buyer",
+      "zone_label": "Slight Buyer's Market",
+      "month_raw": "202611",
+      "est_months_supply": 5.6,
+      "pending_ratio": 0.2147,
+      "days_on_market": 73.0,
+      "price_cut_share": 0.2277,
+      "parts": {
+        "supply": 42,
+        "days_on_market": 6,
+        "price_cuts": 0
+      },
+      "supply_math": {
+        "active_listings": 797,
+        "pending_listings": 171,
+        "est_monthly_contracts": 142,
+        "assumed_pending_months": 1.2
+      }
+    },
+    "Forsyth": {
+      "score": 25,
+      "zone": "slight_buyer",
+      "zone_label": "Slight Buyer's Market",
+      "month_raw": "202611",
+      "est_months_supply": 6.7,
+      "pending_ratio": 0.1781,
+      "days_on_market": 62.0,
+      "price_cut_share": 0.2413,
+      "parts": {
+        "supply": 17,
+        "days_on_market": 44,
+        "price_cuts": 22
+      },
+      "supply_math": {
+        "active_listings": 1249,
+        "pending_listings": 223,
+        "est_monthly_contracts": 186,
         "assumed_pending_months": 1.2
       }
     },
@@ -68,373 +131,298 @@
       }
     },
     "Oconee": {
-      "score": 68,
-      "zone": "slight_seller",
-      "zone_label": "Slight Seller's Market",
-      "month_raw": "202610",
-      "est_months_supply": 4.2,
-      "pending_ratio": 0.2885,
-      "days_on_market": 79.0,
-      "price_cut_share": 0.0984,
+      "score": 52,
+      "zone": "balanced",
+      "zone_label": "Balanced Market",
+      "month_raw": "202611",
+      "est_months_supply": 5.6,
+      "pending_ratio": 0.2136,
+      "days_on_market": 91.0,
+      "price_cut_share": 0.0835,
       "parts": {
-        "supply": 74,
-        "days_on_market": 56,
-        "price_cuts": 67
+        "supply": 42,
+        "days_on_market": 25,
+        "price_cuts": 100
       },
       "supply_math": {
-        "active_listings": 260,
-        "pending_listings": 75,
-        "est_monthly_contracts": 62,
+        "active_listings": 258,
+        "pending_listings": 55,
+        "est_monthly_contracts": 46,
         "assumed_pending_months": 1.2
       }
     },
     "Hall": {
-      "score": 30,
-      "zone": "slight_buyer",
-      "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 6.3,
-      "pending_ratio": 0.1898,
-      "days_on_market": 66.0,
-      "price_cut_share": 0.2402,
+      "score": 20,
+      "zone": "strong_buyer",
+      "zone_label": "Strong Buyer's Market",
+      "month_raw": "202611",
+      "est_months_supply": 6.7,
+      "pending_ratio": 0.1802,
+      "days_on_market": 74.0,
+      "price_cut_share": 0.2068,
       "parts": {
-        "supply": 26,
-        "days_on_market": 33,
-        "price_cuts": 33
-      },
-      "supply_math": {
-        "active_listings": 1175,
-        "pending_listings": 223,
-        "est_monthly_contracts": 186,
-        "assumed_pending_months": 1.2
-      }
-    },
-    "Forsyth": {
-      "score": 38,
-      "zone": "slight_buyer",
-      "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.8,
-      "pending_ratio": 0.2061,
-      "days_on_market": 58.0,
-      "price_cut_share": 0.2904,
-      "parts": {
-        "supply": 37,
-        "days_on_market": 56,
+        "supply": 19,
+        "days_on_market": 22,
         "price_cuts": 22
-      },
-      "supply_math": {
-        "active_listings": 1305,
-        "pending_listings": 269,
-        "est_monthly_contracts": 224,
-        "assumed_pending_months": 1.2
       }
     },
     "Clarke": {
-      "score": 33,
+      "score": 29,
       "zone": "slight_buyer",
       "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.7,
-      "pending_ratio": 0.212,
-      "days_on_market": 67.0,
-      "price_cut_share": 0.1871,
+      "month_raw": "202611",
+      "est_months_supply": 5.6,
+      "pending_ratio": 0.2151,
+      "days_on_market": 77.0,
+      "price_cut_share": 0.1338,
       "parts": {
-        "supply": 41,
-        "days_on_market": 40,
+        "supply": 43,
+        "days_on_market": 20,
         "price_cuts": 10
       },
       "supply_math": {
-        "active_listings": 618,
+        "active_listings": 609,
         "pending_listings": 131,
         "est_monthly_contracts": 109,
-        "assumed_pending_months": 1.2
-      }
-    },
-    "Walton": {
-      "score": 46,
-      "zone": "balanced",
-      "zone_label": "Balanced Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.0,
-      "pending_ratio": 0.2419,
-      "days_on_market": 64.0,
-      "price_cut_share": 0.2319,
-      "parts": {
-        "supply": 56,
-        "days_on_market": 20,
-        "price_cuts": 50
-      },
-      "supply_math": {
-        "active_listings": 645,
-        "pending_listings": 156,
-        "est_monthly_contracts": 130,
-        "assumed_pending_months": 1.2
-      }
-    },
-    "Barrow": {
-      "score": 43,
-      "zone": "balanced",
-      "zone_label": "Balanced Market",
-      "month_raw": "202610",
-      "est_months_supply": 4.4,
-      "pending_ratio": 0.275,
-      "days_on_market": 65.0,
-      "price_cut_share": 0.208,
-      "parts": {
-        "supply": 70,
-        "days_on_market": 11,
-        "price_cuts": 22
-      },
-      "supply_math": {
-        "active_listings": 629,
-        "pending_listings": 173,
-        "est_monthly_contracts": 144,
         "assumed_pending_months": 1.2
       }
     }
   },
   "cities": {
     "Winder": {
-      "score": 49,
-      "zone": "balanced",
-      "zone_label": "Balanced Market",
-      "month_raw": "202610",
-      "est_months_supply": 4.2,
-      "pending_ratio": 0.2848,
-      "days_on_market": 65.0,
-      "price_cut_share": 0.2132,
+      "score": 34,
+      "zone": "slight_buyer",
+      "zone_label": "Slight Buyer's Market",
+      "month_raw": "202611",
+      "est_months_supply": 5.0,
+      "pending_ratio": 0.2423,
+      "days_on_market": 64.0,
+      "price_cut_share": 0.2021,
       "parts": {
-        "supply": 73,
-        "days_on_market": 12,
-        "price_cuts": 38
+        "supply": 57,
+        "days_on_market": 22,
+        "price_cuts": 0
       },
       "zips": [
         "30680"
       ],
-      "active_listings": 309,
+      "active_listings": 324,
       "supply_math": {
-        "active_listings": 309,
-        "pending_listings": 88,
-        "est_monthly_contracts": 73,
+        "active_listings": 324,
+        "pending_listings": 79,
+        "est_monthly_contracts": 66,
         "assumed_pending_months": 1.2
       }
     },
     "Bethlehem": {
-      "score": 50,
-      "zone": "balanced",
-      "zone_label": "Balanced Market",
-      "month_raw": "202610",
-      "est_months_supply": 3.8,
-      "pending_ratio": 0.314,
-      "days_on_market": 71.0,
-      "price_cut_share": 0.2074,
+      "score": 68,
+      "zone": "slight_seller",
+      "zone_label": "Slight Seller's Market",
+      "month_raw": "202611",
+      "est_months_supply": 2.9,
+      "pending_ratio": 0.4201,
+      "days_on_market": 74.0,
+      "price_cut_share": 0.1379,
       "parts": {
-        "supply": 82,
-        "days_on_market": 0,
-        "price_cuts": 38
+        "supply": 100,
+        "days_on_market": 14,
+        "price_cuts": 57
       },
       "zips": [
         "30620"
       ],
-      "active_listings": 86
+      "active_listings": 85
     },
     "Statham": {
-      "score": 41,
-      "zone": "balanced",
-      "zone_label": "Balanced Market",
-      "month_raw": "202610",
-      "est_months_supply": 4.9,
-      "pending_ratio": 0.2448,
-      "days_on_market": 67.0,
-      "price_cut_share": 0.1569,
+      "score": 29,
+      "zone": "slight_buyer",
+      "zone_label": "Slight Buyer's Market",
+      "month_raw": "202611",
+      "est_months_supply": 6.0,
+      "pending_ratio": 0.1986,
+      "days_on_market": 75.0,
+      "price_cut_share": 0.1249,
       "parts": {
-        "supply": 58,
-        "days_on_market": 50,
-        "price_cuts": 0
+        "supply": 32,
+        "days_on_market": 30,
+        "price_cuts": 20
       },
       "zips": [
         "30666"
       ],
-      "active_listings": 143,
+      "active_listings": 139,
       "supply_math": {
-        "active_listings": 143,
-        "pending_listings": 35,
-        "est_monthly_contracts": 29,
+        "active_listings": 139,
+        "pending_listings": 28,
+        "est_monthly_contracts": 23,
         "assumed_pending_months": 1.2
       }
     },
     "Auburn": {
-      "score": 34,
+      "score": 38,
       "zone": "slight_buyer",
       "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 6.2,
-      "pending_ratio": 0.1938,
-      "days_on_market": 58.0,
-      "price_cut_share": 0.1973,
+      "month_raw": "202611",
+      "est_months_supply": 6.0,
+      "pending_ratio": 0.1994,
+      "days_on_market": 68.0,
+      "price_cut_share": 0.1822,
       "parts": {
-        "supply": 29,
-        "days_on_market": 33,
-        "price_cuts": 44
+        "supply": 33,
+        "days_on_market": 43,
+        "price_cuts": 43
       },
       "zips": [
         "30011"
       ],
-      "active_listings": 160,
+      "active_listings": 166,
       "supply_math": {
-        "active_listings": 160,
-        "pending_listings": 31,
-        "est_monthly_contracts": 26,
+        "active_listings": 166,
+        "pending_listings": 33,
+        "est_monthly_contracts": 28,
         "assumed_pending_months": 1.2
       }
     },
     "Braselton": {
-      "score": 31,
+      "score": 33,
       "zone": "slight_buyer",
       "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 6.2,
-      "pending_ratio": 0.1948,
-      "days_on_market": 67.0,
-      "price_cut_share": 0.3258,
+      "month_raw": "202611",
+      "est_months_supply": 5.6,
+      "pending_ratio": 0.2136,
+      "days_on_market": 73.0,
+      "price_cut_share": 0.2347,
       "parts": {
-        "supply": 30,
-        "days_on_market": 64,
-        "price_cuts": 0
+        "supply": 42,
+        "days_on_market": 38,
+        "price_cuts": 12
       },
       "zips": [
         "30517"
       ],
-      "active_listings": 154,
+      "active_listings": 148,
       "supply_math": {
-        "active_listings": 154,
-        "pending_listings": 30,
-        "est_monthly_contracts": 25,
+        "active_listings": 148,
+        "pending_listings": 32,
+        "est_monthly_contracts": 27,
         "assumed_pending_months": 1.2
       }
     },
     "Jefferson": {
-      "score": 25,
+      "score": 22,
       "zone": "slight_buyer",
       "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.8,
-      "pending_ratio": 0.2083,
-      "days_on_market": 74.0,
-      "price_cut_share": 0.2079,
+      "month_raw": "202611",
+      "est_months_supply": 6.2,
+      "pending_ratio": 0.1922,
+      "days_on_market": 73.0,
+      "price_cut_share": 0.1903,
       "parts": {
-        "supply": 39,
+        "supply": 28,
         "days_on_market": 0,
-        "price_cuts": 22
+        "price_cuts": 33
       },
       "zips": [
         "30549"
       ],
-      "active_listings": 288,
-      "supply_math": {
-        "active_listings": 288,
-        "pending_listings": 60,
-        "est_monthly_contracts": 50,
-        "assumed_pending_months": 1.2
-      }
+      "active_listings": 294
     },
     "Hoschton": {
-      "score": 44,
-      "zone": "balanced",
-      "zone_label": "Balanced Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.6,
-      "pending_ratio": 0.2162,
-      "days_on_market": 61.0,
-      "price_cut_share": 0.2315,
+      "score": 35,
+      "zone": "slight_buyer",
+      "zone_label": "Slight Buyer's Market",
+      "month_raw": "202611",
+      "est_months_supply": 5.3,
+      "pending_ratio": 0.227,
+      "days_on_market": 73.0,
+      "price_cut_share": 0.1887,
       "parts": {
-        "supply": 43,
-        "days_on_market": 62,
-        "price_cuts": 25
+        "supply": 49,
+        "days_on_market": 20,
+        "price_cuts": 20
       },
       "zips": [
         "30548"
       ],
-      "active_listings": 333,
+      "active_listings": 315,
       "supply_math": {
-        "active_listings": 333,
+        "active_listings": 315,
         "pending_listings": 72,
         "est_monthly_contracts": 60,
         "assumed_pending_months": 1.2
       }
     },
     "Monroe": {
-      "score": 38,
+      "score": 24,
       "zone": "slight_buyer",
       "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.7,
-      "pending_ratio": 0.2111,
-      "days_on_market": 63.6,
-      "price_cut_share": 0.2101,
+      "month_raw": "202611",
+      "est_months_supply": 6.3,
+      "pending_ratio": 0.1911,
+      "days_on_market": 65.5,
+      "price_cut_share": 0.3411,
       "parts": {
-        "supply": 40,
-        "days_on_market": 20,
-        "price_cuts": 50
+        "supply": 27,
+        "days_on_market": 40,
+        "price_cuts": 0
       },
       "zips": [
         "30655",
         "30656"
       ],
-      "active_listings": 308,
-      "supply_math": {
-        "active_listings": 308,
-        "pending_listings": 65,
-        "est_monthly_contracts": 54,
-        "assumed_pending_months": 1.2
-      }
+      "active_listings": 293
     },
     "Watkinsville": {
-      "score": 86,
-      "zone": "strong_seller",
-      "zone_label": "Strong Seller's Market",
-      "month_raw": "202610",
-      "est_months_supply": 2.9,
-      "pending_ratio": 0.4182,
-      "days_on_market": 74.0,
-      "price_cut_share": 0.1074,
+      "score": 54,
+      "zone": "balanced",
+      "zone_label": "Balanced Market",
+      "month_raw": "202611",
+      "est_months_supply": 4.2,
+      "pending_ratio": 0.2857,
+      "days_on_market": 91.0,
+      "price_cut_share": 0.1026,
       "parts": {
-        "supply": 100,
-        "days_on_market": 67,
-        "price_cuts": 78
+        "supply": 73,
+        "days_on_market": 30,
+        "price_cuts": 40
       },
       "zips": [
         "30677"
       ],
-      "active_listings": 110,
+      "active_listings": 109,
       "supply_math": {
-        "active_listings": 110,
-        "pending_listings": 46,
-        "est_monthly_contracts": 38,
+        "active_listings": 109,
+        "pending_listings": 31,
+        "est_monthly_contracts": 26,
         "assumed_pending_months": 1.2
       }
     },
     "Athens": {
-      "score": 33,
+      "score": 36,
       "zone": "slight_buyer",
       "zone_label": "Slight Buyer's Market",
-      "month_raw": "202610",
-      "est_months_supply": 5.9,
-      "pending_ratio": 0.2045,
-      "days_on_market": 67.4,
-      "price_cut_share": 0.1832,
+      "month_raw": "202611",
+      "est_months_supply": 5.6,
+      "pending_ratio": 0.2137,
+      "days_on_market": 75.1,
+      "price_cut_share": 0.1397,
       "parts": {
-        "supply": 36,
-        "days_on_market": 40,
-        "price_cuts": 20
+        "supply": 42,
+        "days_on_market": 30,
+        "price_cuts": 30
       },
       "zips": [
         "30601",
         "30605",
         "30606"
       ],
-      "active_listings": 572
+      "active_listings": 562,
+      "supply_math": {
+        "active_listings": 562,
+        "pending_listings": 121,
+        "est_monthly_contracts": 101,
+        "assumed_pending_months": 1.2
+      }
     }
   }
 }
