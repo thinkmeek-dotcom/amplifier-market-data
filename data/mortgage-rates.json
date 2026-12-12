@@ -4,10 +4,10 @@
  "attribution": "Freddie Mac Primary Mortgage Market Survey\u00ae",
  "attribution_link": "https://www.freddiemac.com/pmms",
  "source_file": "https://www.freddiemac.com/pmms/docs/PMMS_history.csv",
- "generated_at": "2026-12-04T21:52:00+00:00",
+ "generated_at": "2026-12-12T06:58:14+00:00",
  "latest": {
-  "date": "2026-12-03",
-  "rate": 7.21
+  "date": "2026-12-10",
+  "rate": 7.23
  },
  "high": {
   "date": "2026-10-15",
@@ -18,15 +18,11 @@
   "rate": 5.98
  },
  "year_ago": {
-  "date": "2025-12-04",
-  "rate": 6.19
+  "date": "2025-12-11",
+  "rate": 6.22
  },
- "change_vs_year_ago": 1.02,
+ "change_vs_year_ago": 1.01,
  "observations": [
-  {
-   "date": "2023-12-07",
-   "rate": 7.03
-  },
   {
    "date": "2023-12-14",
    "rate": 6.95
@@ -650,6 +646,10 @@
   {
    "date": "2026-12-03",
    "rate": 7.21
+  },
+  {
+   "date": "2026-12-10",
+   "rate": 7.23
   }
  ]
 }
